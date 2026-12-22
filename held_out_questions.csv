@@ -1,0 +1,11 @@
+id,question
+H01,"How many ore tonnes were moved over the 14 days, and what percentage of plan is that?"
+H02,Which crew moved the most total tonnes over the 14 days?
+H03,Which single shift moved the most total tonnes?
+H04,"On how many shifts were delays recorded in the shift summary, and how many delay minutes in total?"
+H05,How many loads did the fleet haul on November 10 in total (both shifts)?
+H06,"How many network-link (comms) faults were logged, and which truck had them?"
+H07,What unplanned downtime did the shovels have over the period?
+H08,Which weather events were recorded and on what dates?
+H09,What happened at Crusher 1 on November 13?
+H10,Was there a lost-time injury during the period?

@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+agent_answers*.csv
+held_out*answers*.csv
+*KEY*
+*.xlsx
+*.zip
+README_old.md
+app2.py
+instructions(2).txt

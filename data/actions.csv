@@ -1,0 +1,5 @@
+action_id,action,owner,status
+A-02,HT-07 repeated GPS dropouts: inspect antenna and cabling (no GPS faults on HT-07 since cable replaced; closed),Fleet maintenance,Closed
+A-03,Review hydraulic hose age on all shovels,Shovel maintenance,Open
+A-06,Rehandle ore from ROM stockpile after Crusher 1 stop,Mine operations,Open
+A-07,Repair water truck WT-02 pump,Fleet maintenance,Open

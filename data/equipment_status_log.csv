@@ -1,0 +1,74 @@
+log_id,date,shift,equipment_id,equipment_type,fault_code,category,description,start_time,end_time,downtime_min,location,action
+EQ-0001,2026-11-01,Day,HT-01,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-01 06:30,2026-11-01 10:30,240,Truck shop,Completed
+EQ-0002,2026-11-01,Day,HT-09,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-01 08:48,2026-11-01 09:40,52,North Pit,Cleared
+EQ-0003,2026-11-01,Night,HT-03,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-02 04:39,2026-11-02 04:59,20,ROM pad,Cleared
+EQ-0004,2026-11-02,Day,HT-02,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-02 06:30,2026-11-02 10:30,240,Truck shop,Completed
+EQ-0005,2026-11-02,Day,HT-08,Haul truck,BRK-330,Brakes,Retarder warning; inspected and cleared,2026-11-02 09:59,2026-11-02 10:52,53,Waste Dump 2,Cleared
+EQ-0006,2026-11-02,Night,HT-02,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-02 22:58,2026-11-02 23:28,30,North Pit,Cleared
+EQ-0007,2026-11-02,Night,HT-04,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-03 02:30,2026-11-03 03:38,68,ROM pad,Cleared
+EQ-0008,2026-11-03,Day,HT-03,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-03 06:30,2026-11-03 10:30,240,Truck shop,Completed
+EQ-0009,2026-11-03,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-03 12:49,2026-11-03 12:59,10,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0010,2026-11-03,Day,HT-03,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-03 13:02,2026-11-03 13:48,46,Waste Dump 2,Cleared
+EQ-0011,2026-11-03,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-03 19:39,2026-11-03 19:55,16,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0012,2026-11-03,Night,HT-04,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-03 21:06,2026-11-03 21:48,42,West Pit,Cleared
+EQ-0013,2026-11-03,Night,HT-08,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-04 01:06,2026-11-04 01:56,50,Waste Dump 2,Cleared
+EQ-0014,2026-11-03,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-04 04:50,2026-11-04 05:01,11,North Pit ramp,Self-recovered; logged for follow-up
+EQ-0015,2026-11-04,Day,HT-04,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-04 06:30,2026-11-04 10:30,240,Truck shop,Completed
+EQ-0016,2026-11-04,Day,HT-04,Haul truck,TYR-410,Tyre,Rear left tyre cut on sharp rock; tyre changed,2026-11-04 10:25,2026-11-04 13:20,175,West Pit bench 1180,Tyre changed in field
+EQ-0017,2026-11-04,Day,HT-03,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-04 16:03,2026-11-04 16:56,53,Waste Dump 2,Cleared
+EQ-0018,2026-11-04,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-04 19:15,2026-11-04 19:27,12,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0019,2026-11-04,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-04 21:46,2026-11-04 22:11,25,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0020,2026-11-04,Night,HT-05,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-05 02:17,2026-11-05 02:56,39,ROM pad,Cleared
+EQ-0021,2026-11-05,Day,HT-05,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-05 06:30,2026-11-05 10:30,240,Truck shop,Completed
+EQ-0022,2026-11-05,Day,HT-12,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-05 07:43,2026-11-05 08:31,48,ROM pad,Cleared
+EQ-0023,2026-11-05,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-05 08:37,2026-11-05 08:52,15,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0024,2026-11-05,Day,HT-04,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-05 16:11,2026-11-05 17:02,51,ROM pad,Cleared
+EQ-0025,2026-11-05,Night,SH-02,Shovel,HYD-305,Hydraulic,Main boom hydraulic hose burst; hose replaced,2026-11-05 22:10,2026-11-06 02:40,270,North Pit bench 1240,Hose replaced; spill contained
+EQ-0026,2026-11-06,Day,HT-06,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-06 06:30,2026-11-06 10:30,240,Truck shop,Completed
+EQ-0027,2026-11-06,Day,HT-10,Haul truck,COM-110,Comms,Network link to FMS lost; truck parked until link restored,2026-11-06 08:41,2026-11-06 08:53,12,West Pit ramp,Reported to network team
+EQ-0028,2026-11-06,Day,HT-04,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-06 09:14,2026-11-06 10:14,60,ROM pad,Cleared
+EQ-0029,2026-11-06,Day,HT-08,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-06 09:58,2026-11-06 10:29,31,ROM pad,Cleared
+EQ-0030,2026-11-06,Day,HT-10,Haul truck,COM-110,Comms,Network link to FMS lost; truck parked until link restored,2026-11-06 14:05,2026-11-06 14:14,9,West Pit ramp,Reported to network team
+EQ-0031,2026-11-06,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-06 15:32,2026-11-06 15:42,10,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0032,2026-11-06,Night,HT-05,Haul truck,BRK-330,Brakes,Retarder warning; inspected and cleared,2026-11-06 19:16,2026-11-06 20:06,50,North Pit,Cleared
+EQ-0033,2026-11-06,Night,HT-10,Haul truck,COM-110,Comms,Network link to FMS lost; truck parked until link restored,2026-11-06 21:30,2026-11-06 21:44,14,West Pit ramp,Reported to network team
+EQ-0034,2026-11-06,Night,HT-03,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-06 23:14,2026-11-06 23:25,11,West Pit ramp,Self-recovered
+EQ-0035,2026-11-06,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-07 03:00,2026-11-07 03:10,10,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0036,2026-11-07,Day,HT-07,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-07 06:30,2026-11-07 10:30,240,Truck shop,Completed
+EQ-0037,2026-11-07,Day,HT-03,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-07 07:36,2026-11-07 08:36,60,North Pit,Cleared
+EQ-0038,2026-11-07,Day,HT-10,Haul truck,COM-110,Comms,Network link to FMS lost; truck parked until link restored,2026-11-07 09:12,2026-11-07 09:19,7,West Pit ramp,Reported to network team
+EQ-0039,2026-11-07,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-07 09:50,2026-11-07 10:00,10,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0040,2026-11-07,Day,HT-10,Haul truck,COM-110,Comms,Network link to FMS lost; truck parked until link restored,2026-11-07 15:48,2026-11-07 15:59,11,West Pit ramp,Reported to network team
+EQ-0041,2026-11-08,Day,HT-08,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-08 06:30,2026-11-08 10:30,240,Truck shop,Completed
+EQ-0042,2026-11-08,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-08 07:36,2026-11-08 07:45,9,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0043,2026-11-08,Day,HT-05,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-08 08:24,2026-11-08 09:35,71,Waste Dump 2,Cleared
+EQ-0044,2026-11-08,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-08 15:45,2026-11-08 15:56,11,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0045,2026-11-08,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-08 19:05,2026-11-08 19:27,22,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0046,2026-11-08,Night,HT-12,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-08 21:13,2026-11-08 22:02,49,Waste Dump 2,Cleared
+EQ-0047,2026-11-08,Night,HT-03,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-08 21:47,2026-11-08 22:38,51,North Pit,Cleared
+EQ-0048,2026-11-09,Day,HT-09,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-09 06:30,2026-11-09 10:30,240,Truck shop,Completed
+EQ-0049,2026-11-09,Day,HT-02,Haul truck,BRK-330,Brakes,Retarder warning; inspected and cleared,2026-11-09 07:07,2026-11-09 07:45,38,West Pit,Cleared
+EQ-0050,2026-11-09,Day,HT-02,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-09 16:19,2026-11-09 17:21,62,West Pit,Cleared
+EQ-0051,2026-11-09,Night,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-10 03:31,2026-11-10 03:55,24,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0052,2026-11-10,Day,HT-10,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-10 06:30,2026-11-10 10:30,240,Truck shop,Completed
+EQ-0053,2026-11-10,Day,SH-01,Shovel,PM-900,Planned maintenance,Scheduled shovel service (bucket teeth and lube),2026-11-10 06:30,2026-11-10 12:30,360,North Pit bench 1240,Completed
+EQ-0054,2026-11-10,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-10 10:01,2026-11-10 10:24,23,ROM pad approach,Self-recovered; logged for follow-up
+EQ-0055,2026-11-10,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-10 10:12,2026-11-10 10:20,8,North Pit ramp,Self-recovered; logged for follow-up
+EQ-0056,2026-11-10,Day,HT-02,Haul truck,BRK-330,Brakes,Retarder warning; inspected and cleared,2026-11-10 13:57,2026-11-10 14:13,16,Waste Dump 2,Cleared
+EQ-0057,2026-11-10,Night,HT-03,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-10 20:39,2026-11-10 21:03,24,ROM pad,Cleared
+EQ-0058,2026-11-11,Day,HT-11,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-11 06:30,2026-11-11 10:30,240,Truck shop,Completed
+EQ-0059,2026-11-11,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-11 07:57,2026-11-11 08:05,8,North Pit bench 1240,Self-recovered; logged for follow-up
+EQ-0060,2026-11-11,Day,HT-07,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-11 08:19,2026-11-11 08:39,20,North Pit ramp,Self-recovered; logged for follow-up
+EQ-0061,2026-11-11,Day,HT-12,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-11 09:11,2026-11-11 09:26,15,North Pit,Cleared
+EQ-0062,2026-11-11,Night,HT-07,Haul truck,PM-900,Planned maintenance,GPS antenna cable found chafed at cab entry; cable and connector replaced,2026-11-11 19:30,2026-11-11 21:05,95,Truck shop,Repair complete; monitor 72 h
+EQ-0063,2026-11-11,Night,HT-12,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-11 21:17,2026-11-11 21:41,24,Waste Dump 2,Cleared
+EQ-0064,2026-11-11,Night,HT-02,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-11 22:25,2026-11-11 22:46,21,North Pit,Cleared
+EQ-0065,2026-11-12,Day,HT-12,Haul truck,PM-900,Planned maintenance,Scheduled 500-hour service,2026-11-12 06:30,2026-11-12 10:30,240,Truck shop,Completed
+EQ-0066,2026-11-12,Day,HT-04,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-12 07:19,2026-11-12 08:02,43,North Pit,Cleared
+EQ-0067,2026-11-12,Night,HT-08,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-12 21:52,2026-11-12 22:25,33,North Pit,Cleared
+EQ-0068,2026-11-12,Night,HT-01,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-13 04:29,2026-11-13 05:06,37,West Pit,Cleared
+EQ-0069,2026-11-13,Day,HT-05,Haul truck,BRK-330,Brakes,Retarder warning; inspected and cleared,2026-11-13 07:44,2026-11-13 08:46,62,Waste Dump 2,Cleared
+EQ-0070,2026-11-13,Day,HT-11,Haul truck,GPS-201,GPS,GPS position quality low; truck stopped by FMS until fix regained,2026-11-13 10:02,2026-11-13 10:11,9,North Pit ramp,Self-recovered
+EQ-0071,2026-11-13,Day,HT-05,Haul truck,ELE-220,Electrical,Alternator warning; checked and reset,2026-11-13 13:19,2026-11-13 13:51,32,Waste Dump 2,Cleared
+EQ-0072,2026-11-14,Day,HT-03,Haul truck,TYR-410,Tyre,Low tyre pressure warning; tyre inflated,2026-11-14 12:09,2026-11-14 12:37,28,Waste Dump 2,Cleared
+EQ-0073,2026-11-14,Night,HT-08,Haul truck,ENG-150,Engine,High coolant temperature warning; cooled down and checked,2026-11-15 03:13,2026-11-15 03:32,19,Waste Dump 2,Cleared
